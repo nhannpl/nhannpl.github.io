@@ -23,7 +23,7 @@ The production build exports a fully static site into `out/`, which is what GitH
 
 ## Deploy to GitHub Pages
 
-1. Push this project to a GitHub repository.
+1. Push this project to a GitHub repository named `nhannpl.github.io`.
 2. If the repository is on GitHub Free, make sure the repository is public.
 3. In GitHub, open `Settings` → `Pages`.
 4. Set `Source` to `GitHub Actions`.
@@ -31,8 +31,7 @@ The production build exports a fully static site into `out/`, which is what GitH
 
 The workflow in `.github/workflows/deploy-pages.yml` builds the site and publishes `out/` automatically.
 
-For a project repository, the site will publish under `https://<your-user>.github.io/<repo>/`.
-For a user repository named `<your-user>.github.io`, it will publish at the domain root.
+This repository name makes it a user site, so it will publish at `https://nhannpl.github.io/`.
 
 ## Notes
 
