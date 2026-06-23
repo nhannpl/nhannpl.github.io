@@ -6,7 +6,7 @@ export const SITE = {
   bio: "Software engineer and full-stack developer based in Winnipeg, building intelligent, reliable products across web, AI, data, and cloud—from real-time computer vision systems to public-data tools and interactive experiences.",
   shortBio:
     "I turn complex systems into fast, thoughtful products people can actually use.",
-  email: "nhannpl@example.com",
+  email: "nhannpl.github.io@gmail.com",
   location: "Winnipeg, Manitoba",
   timezone: "America/Winnipeg (Central Time)",
   github: "https://github.com/nhannpl",
